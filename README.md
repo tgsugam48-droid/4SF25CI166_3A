@@ -5,11 +5,13 @@
 
 This project examines how app reach varies across categories, price models and update cohorts. It compares review counts with star ratings and checks whether missing ratings affect the interpretation.
 
+[Open the code notebook](Milestone_2.ipynb) · [View the saved charts and results](https://github.com/tgsugam48-droid/4SF25CI166_3A/blob/08b5b6357d648479b78d15e33c1d18d62c835af5/Milestone_2.ipynb)
+
 ## Project files
 
 | File | Purpose |
 |---|---|
-| [Milestone_2.ipynb](Milestone_2.ipynb) | Executed notebook with all five tasks, eight plots, observations and validation |
+| [Milestone_2.ipynb](Milestone_2.ipynb) | Python cells for all five tasks. Run All to generate the results and eight plots. |
 | [googleplaystore.csv](googleplaystore.csv) | Unmodified [source CSV](https://raw.githubusercontent.com/krishnaik06/playstore-Dataset/main/googleplaystore.csv) from the instructor’s list |
 | [playstore_processed.csv](playstore_processed.csv) | One row per title including 12 new features |
 | [requirements.txt](requirements.txt) | Python analysis packages |
